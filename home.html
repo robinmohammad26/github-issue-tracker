@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Github Issues Tracker Website</title>
+    <!-- DaisyUi and Tailwind Css -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <!-- Style Css -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="bg-[#F8FAFC]">
+    <header class="bg-base-100 shadow-sm">
+        <div class="navbar w-11/12 mx-auto">
+            <div class="flex-1">
+                <div class="flex items-center">
+                    <img class="w-[50px] h-[50px]" src="./assets/github-logo.png" alt="">
+                    <a class="btn btn-ghost text-xl">GitHub Issues Tracker</a>
+                </div>
+            </div>
+            <div class="flex gap-2">
+                <div class="join">
+                    <div>
+                        <label class="input validator join-item">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" placeholder="Search issues..." required />
+                        </label>
+                    </div>
+                    <button class="btn btn-primary join-item"><i class="fa-solid fa-plus"></i> New Issue</button>
+                </div>
+            </div>
+        </div>
+    </header>
+</body>
+
+</html>

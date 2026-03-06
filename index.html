@@ -15,8 +15,7 @@
     <!-- Google font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
     <!-- Style Css -->
     <link rel="stylesheet" href="./style.css">
 </head>
@@ -33,14 +32,14 @@
                     </div>
 
                     <label class="label text-[1rem] text-black font-semibold">Username</label>
-                    <input type="text" class="input w-full" placeholder="Enter Username" />
+                    <input type="text" id="user" class="input w-full" placeholder="Enter Username" />
                     <span class="text-[1rem] text-blue-500">Default : admin</span>
 
                     <label class="label text-[1rem] text-black font-semibold">Password</label>
-                    <input type="password" class="input w-full" placeholder="Enter Password" />
+                    <input type="password" id="password" class="input w-full" placeholder="Enter Password" />
                     <span class="text-[1rem] text-blue-500">Default : admin123</span>
 
-                    <button class="btn btn-primary mt-4">Sign In</button>
+                    <button id="loginBtn" class="btn btn-primary mt-4">Sign In</button>
                     <div class="text-center space-y-4 mt-5">
                         <p class="text-[1.3rem]">OR</p>
                         <p class="text-[1rem] text-gray-400">Demo Credentials:</p>
@@ -53,6 +52,7 @@
             </div>
         </div>
     </header>
+    <script src="./js/login.js"></script>
 </body>
 
 </html>
