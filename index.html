@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Github Issues Tracker Website</title>
+    <!-- DaisyUi and Tailwind Css -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Style Css -->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="bg-[#F8FAFC]">
+    <header>
+        <div class="container mx-auto flex justify-center items-center h-screen">
+            <div>
+                <fieldset class="fieldset bg-white shadow-2xl rounded-box min-w-[450px] px-8 py-12">
+                    <div class="text-center space-y-3">
+                        <img class="mx-auto" src="./assets/github-logo.png" alt="">
+                        <h1 class="text-xl font-bold">GitHub Issues Tracker</h1>
+                        <p class="text-[1rem] text-[#64748B]">Sign in to manage your issues</p>
+                    </div>
+
+                    <label class="label text-[1rem] text-black font-semibold">Username</label>
+                    <input type="text" class="input w-full" placeholder="Enter Username" />
+                    <span class="text-[1rem] text-blue-500">Default : admin</span>
+
+                    <label class="label text-[1rem] text-black font-semibold">Password</label>
+                    <input type="password" class="input w-full" placeholder="Enter Password" />
+                    <span class="text-[1rem] text-blue-500">Default : admin123</span>
+
+                    <button class="btn btn-primary mt-4">Sign In</button>
+                    <div class="text-center space-y-4 mt-5">
+                        <p class="text-[1.3rem]">OR</p>
+                        <p class="text-[1rem] text-gray-400">Demo Credentials:</p>
+                        <div>
+                            <p class="text-[1rem]">Username: admin</p>
+                            <p class="text-[1rem]">Password: admin123</p>
+                        </div>
+                    </div>
+                </fieldset>
+            </div>
+        </div>
+    </header>
+</body>
+
+</html>
