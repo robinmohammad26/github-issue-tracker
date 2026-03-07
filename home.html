@@ -42,6 +42,52 @@
             </div>
         </div>
     </header>
+    <!-- Tab section -->
+     <section id="tabSection" class="mt-12 mb-12 w-11/12 mx-auto">
+        <div class="bg-white shadow-xs p-8 rounded-md space-x-1">
+            <button class="btn btn-primary">All</button>
+            <button class="btn ">Open</button>
+            <button class="btn ">Closed</button>
+        </div>
+     </section>
+     <!-- Issues Count Section -->
+      <section id="tabSection" class="mt-12 mb-12 w-11/12 mx-auto rounded-md">
+        <div class="bg-white shadow-xs p-8 space-x-1 flex justify-between items-center">
+            <div class="issue-left flex gap-3 items-center">
+                <div class="bg-sky-100 p-2 rounded-full">
+                    <img src="./assets/Aperture.png" alt="">
+                </div>
+                <div class="cont">
+                    <h3 class="text-[1.4rem] font-bold">50 Issues</h3>
+                    <p class="text-neutral-300">Track and manage your project issues</p>
+                </div>
+            </div>
+            <div class="issue-right flex gap-4">
+                <p class="text-neutral-600"><i class="fa-solid fa-circle text-green-500"></i> Open</p>
+                <p class="text-neutral-600"><i class="fa-solid fa-circle text-purple-500"></i> Closed</p>
+            </div>
+        </div>
+        <!-- Issue card section -->
+         <section class="grid grid-cols-1 md:grid-cols-4 gap-3 p-6">
+            <div class="p-8 shadow-xl rounded-md space-y-6 border-t-green-500 border-t-4">
+                <div class="flex justify-between">
+                    <img src="./assets/Open-Status.png" alt="">
+                    <span class="bg-red-200 px-4 py-1 rounded-full text-red-600">High</span>
+                </div>
+                <h3 class="text-[1.5rem] font-semibold">Fix navigation menu on mobile devices</h3>
+                <p class="text-[1rem] text-gray-400">The navigation menu doesn't collapse properly on mobile devices...</p>
+                <div>
+                    <span class="bg-red-100 px-4 py-1 rounded-full text-red-500 border-red-500 border">Bug</span>
+                    <span class="bg-yellow-100 px-4 py-1 rounded-full text-yellow-500 border-yellow-500 border">help wanted</span>
+                </div>
+                <hr class="w-full text-gray-300">
+                <div class="space-y-3">
+                    <p class="text-neutral-300">#1 by john_doe</p>
+                    <p class="text-neutral-300">1/15/2024</p>
+                </div>
+            </div>
+         </section>
+     </section>
 </body>
 
 </html>
