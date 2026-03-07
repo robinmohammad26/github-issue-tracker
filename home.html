@@ -45,9 +45,9 @@
     <!-- Tab section -->
      <section id="tabSection" class="mt-12 mb-12 w-11/12 mx-auto">
         <div class="bg-white shadow-xs p-8 rounded-md space-x-1">
-            <button class="btn btn-primary">All</button>
-            <button class="btn ">Open</button>
-            <button class="btn ">Closed</button>
+            <button id="all" class="btn btn-primary newClass">All</button>
+            <button id="open" class="btn ">Open</button>
+            <button id="closed" class="btn ">Closed</button>
         </div>
      </section>
      <!-- Issues Count Section -->
@@ -68,7 +68,7 @@
             </div>
         </div>
         <!-- Issue card section -->
-         <section class="grid grid-cols-1 md:grid-cols-4 gap-3 p-6">
+         <section id="issus-container" class="grid grid-cols-1 md:grid-cols-4 gap-3 p-6">
             <div class="p-8 shadow-xl rounded-md space-y-6 border-t-green-500 border-t-4">
                 <div class="flex justify-between">
                     <img src="./assets/Open-Status.png" alt="">
@@ -88,6 +88,7 @@
             </div>
          </section>
      </section>
+     <script src="./js/main.js"></script>
 </body>
 
 </html>
