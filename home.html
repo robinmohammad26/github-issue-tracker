@@ -45,9 +45,9 @@
     <!-- Tab section -->
     <section id="tabSection" class="mt-12 mb-12 w-11/12 mx-auto">
         <div class="bg-white shadow-xs p-8 rounded-md space-x-1">
-            <button id="all" class="btn btn-primary newClass">All</button>
-            <button id="open" class="btn ">Open</button>
-            <button id="closed" class="btn ">Closed</button>
+            <button id="all" onclick="loadToggleBtn('all',this)" class="btn btn-primary newClass active">All</button>
+            <button id="open" onclick="loadToggleBtn('open',this)" class="btn active">Open</button>
+            <button id="closed" onclick="loadToggleBtn('closed',this)" class="btn active">Closed</button>
         </div>
     </section>
     <!-- Issues Count Section -->
@@ -67,6 +67,10 @@
                 <p class="text-neutral-600"><i class="fa-solid fa-circle text-purple-500"></i> Closed</p>
             </div>
         </div>
+        <!-- Open issue card section -->
+         <section id="open-issue" class="grid grid-cols-1 md:grid-cols-4 gap-6 p-6 hidden"></section>
+         <!-- Closed issue card section -->
+         <section id="closed-issue" class="grid grid-cols-1 md:grid-cols-4 gap-6 p-6 hidden"></section>
         <!-- Issue card section -->
         <section id="issus-container" class="grid grid-cols-1 md:grid-cols-4 gap-6 p-6">
             <!-- <span class="bg-red-100 px-4 py-1 rounded-full text-red-500 border-red-500 border">Bug</span>
