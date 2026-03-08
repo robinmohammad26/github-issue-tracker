@@ -64,8 +64,8 @@ const loadIssueData = (issues) => {
                     </div>
                     <hr class="w-full text-gray-300">
                     <div class="space-y-3">
-                        <p class="text-neutral-300">${issue.author}</p>
-                        <p class="text-neutral-300">${issue.createdAt}</p>
+                        <p class="text-neutral-500">${issue.author}</p>
+                        <p class="text-neutral-500">${issue.createdAt}</p>
                     </div>
                 </div> 
             `
@@ -86,25 +86,29 @@ const showIssueDetails = (id) => {
 const showDetails = (getData) => {
     const detailsModal = document.getElementById('issue-del-container');
     detailsModal.innerHTML = `
-                    <div class="flex justify-between">
-                        <img src="./assets/Open-Status.png" alt="">
-                        <span class="bg-red-200 px-4 py-1 rounded-full text-red-600">${getData.priority}</span>
-                    </div>
-                    <h3 class="text-[1.5rem] font-semibold">${getData.title}</h3>
+                <h3 class="text-[1.5rem] font-semibold">${getData.title}</h3>
+                <div class="flex items-center gap-2">
+                    <span class="bg-green-200 px-4 py-1 rounded-full text-green-500">${getData.status}</span>
+                    <span class="text-neutral-500">Opened by Fahim Ahmed</span>
+                    <span class="text-neutral-500">${getData.updatedAt}</span>
+                </div>
+                <div>
+                    ${createBugItems(getData.labels)}
+                </div>
                     <p class="text-[1rem] text-gray-400">${getData.description}</p>
-                    <div>
-    
-                        ${createBugItems(getData.labels)}
-                        
-                    </div>
-                    <hr class="w-full text-gray-300">
-                    <div class="space-y-3">
-                        <p class="text-neutral-300">${getData.author}</p>
-                        <p class="text-neutral-300">${getData.createdAt}</p>
+                    <div class="space-y-3 flex justify-between">
+                        <div>
+                            <p class="text-neutral-500">Assign By:</p>
+                        <p class="font-bold">${getData.assignee}</p>
+                        </div>
+                        <div>
+                        <p class="text-neutral-500">Priority:</p>
+                        <p class="bg-red-200 px-4 py-1 rounded-full text-red-500">${getData.priority}</p>
+                        </div>
                     </div>
                 <form method="dialog">
                     <!-- if there is a button in form, it will close the modal -->
-                    <button class="btn">Close</button>
+                    <button class="btn btn-primary outline-0">Close</button>
                 </form>
     `;
 
@@ -123,6 +127,23 @@ function loadToggleBtn(type, element) {
         activeTab(element)
     }
 }
+
+
+// Search issue here
+
+document.getElementById('search-issue').addEventListener('click', () => {
+    const inputVal = document.getElementById('input-search').value;
+    const finalInpuVal = inputVal.trim().toLowerCase();
+
+    
+    fetch('https://phi-lab-server.vercel.app/api/v1/lab/issues/')
+    .then((res) => res.json())
+    .then((data) => {
+        const allowData = data.data;
+        const filterWord = allowData.filter((world) => world.description.toLowerCase().includes(finalInpuVal))
+        loadIssueData(filterWord)
+    })
+})
 
 
 getIssuesData()

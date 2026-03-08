@@ -34,10 +34,10 @@
                     <div>
                         <label class="input validator join-item">
                             <i class="fa-solid fa-magnifying-glass"></i>
-                            <input type="text" placeholder="Search issues..." required />
+                            <input id="input-search" type="text" placeholder="Search issues..." required />
                         </label>
                     </div>
-                    <button class="btn btn-primary join-item"><i class="fa-solid fa-plus"></i> New Issue</button>
+                    <button id="search-issue" class="btn btn-primary join-item"><i class="fa-solid fa-plus"></i> New Issue</button>
                 </div>
             </div>
         </div>
@@ -78,7 +78,7 @@
     <!-- Single Issue Details section -->
         <dialog id="word_modal" class="modal modal-bottom sm:modal-middle">
             <div class="modal-box">
-                <div id="issue-del-container" class="space-y-6"><h1>Hello Modal</h1></div>
+                <div id="issue-del-container" class="space-y-6 p-2"></div>
             </div>
         </dialog>
     <script src="./js/main.js"></script>
