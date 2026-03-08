@@ -1,3 +1,11 @@
 *{
     font-family: "Geist", sans-serif;
 }
+
+.border-open{
+    border-top: 5px solid red;
+}
+
+.border-closed{
+    border-top: 5px solid green;
+}

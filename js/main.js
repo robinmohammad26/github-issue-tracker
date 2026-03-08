@@ -49,8 +49,9 @@ const loadIssueData = (issues) => {
     issues.forEach(issue => {
 
         const createIssueDiv = document.createElement('div');
+        
         createIssueDiv.innerHTML = `
-               <div onclick="showIssueDetails(${issue.id})" class="p-8 shadow-xl rounded-md space-y-6 border-t-green-500 border-t-4">
+               <div id="add-border" onclick="showIssueDetails(${issue.id})" class="p-8 shadow-xl rounded-md space-y-6 ">
                     <div class="flex justify-between">
                         <img src="./assets/Open-Status.png" alt="">
                         <span class="bg-red-200 px-4 py-1 rounded-full text-red-600">${issue.priority}</span>
@@ -70,6 +71,18 @@ const loadIssueData = (issues) => {
                 </div> 
             `
         issueContainer.appendChild(createIssueDiv)
+        const borderDivId = document.querySelectorAll('#add-border');
+        if(issue.status === "open"){
+            borderDivId.forEach(element => {
+                element.classList.add('border-open')
+                element.classList.remove('border-closed')
+            });
+        }else if(issue.status === "closed"){
+            borderDivId.forEach(element => {
+                element.classList.add('border-closed')
+                element.classList.remove('border-open')
+            });
+        }
     });
 
 }
