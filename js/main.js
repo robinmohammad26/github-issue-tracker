@@ -9,6 +9,7 @@ let allIssueData = [];
 */
 
 async function getIssuesData() {
+    manageSpinner(true);
     const getIssue = await fetch('https://phi-lab-server.vercel.app/api/v1/lab/issues');
     const datas = await getIssue.json();
     allIssueData = datas;
@@ -26,6 +27,18 @@ const activeTab = (elm) => {
     })
 
     elm.classList.add("btn-primary")
+}
+
+// Loading spinner
+
+const manageSpinner = (status) => {
+    if(status == true){
+        document.getElementById('lodingSpinner').classList.remove('hidden');
+        document.getElementById('issus-container').classList.add('hidden');
+    }else{
+        document.getElementById('issus-container').classList.remove('hidden');
+        document.getElementById('lodingSpinner').classList.add('hidden');
+    }
 }
 
 
@@ -70,7 +83,9 @@ const loadIssueData = (issues) => {
                     </div>
                 </div> 
             `
-        issueContainer.appendChild(createIssueDiv)
+            issueContainer.appendChild(createIssueDiv)
+            manageSpinner(false);
+       
         const borderDivId = document.querySelectorAll('#add-border');
         if(issue.status === "open"){
             borderDivId.forEach(element => {
@@ -84,6 +99,7 @@ const loadIssueData = (issues) => {
             });
         }
     });
+
 
 }
 
@@ -133,10 +149,12 @@ const showDetails = (getData) => {
 function loadToggleBtn(type, element) {
     if (type === 'all') {
         loadIssueData(allIssueData.data)
+        manageSpinner(false);
         activeTab(element)
     } else {
         const filterIssue = allIssueData.data.filter(issue => issue.status === type);
         loadIssueData(filterIssue)
+        manageSpinner(false);
         activeTab(element)
     }
 }

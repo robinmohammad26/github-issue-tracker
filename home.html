@@ -22,11 +22,11 @@
 
 <body class="bg-[#F8FAFC]">
     <header class="bg-base-100 shadow-sm">
-        <div class="navbar w-11/12 mx-auto">
+        <div class="navbar w-11/12 mx-auto justify-between">
             <div class="flex-1">
                 <div class="flex items-center">
                     <img class="w-[50px] h-[50px]" src="./assets/github-logo.png" alt="">
-                    <a class="btn btn-ghost text-xl">GitHub Issues Tracker</a>
+                    <a class="btn btn-ghost text-xl max-sm:hidden">GitHub Issues Tracker</a>
                 </div>
             </div>
             <div class="flex gap-2">
@@ -37,11 +37,13 @@
                             <input id="input-search" type="text" placeholder="Search issues..." required />
                         </label>
                     </div>
-                    <button id="search-issue" class="btn btn-primary join-item"><i class="fa-solid fa-plus"></i> New Issue</button>
+                    <button id="search-issue" class="btn btn-primary join-item"><i class="fa-solid fa-plus"></i> New
+                        Issue</button>
                 </div>
             </div>
         </div>
     </header>
+
     <!-- Tab section -->
     <section id="tabSection" class="mt-12 mb-12 w-11/12 mx-auto">
         <div class="bg-white shadow-xs p-8 rounded-md space-x-1">
@@ -67,7 +69,11 @@
                 <p class="text-neutral-600"><i class="fa-solid fa-circle text-purple-500"></i> Closed</p>
             </div>
         </div>
-        
+        <!-- Add Loader -->
+        <section id="lodingSpinner" class="flex justify-center py-10 hidden">
+            <span class="loading loading-bars loading-xl"></span>
+        </section>
+
         <!-- Issue card section -->
         <section id="issus-container" class="grid grid-cols-1 md:grid-cols-4 gap-6 p-6">
             <!-- <span class="bg-red-100 px-4 py-1 rounded-full text-red-500 border-red-500 border">Bug</span>
@@ -76,11 +82,11 @@
         </section>
     </section>
     <!-- Single Issue Details section -->
-        <dialog id="word_modal" class="modal modal-bottom sm:modal-middle">
-            <div class="modal-box">
-                <div id="issue-del-container" class="space-y-6 p-2"></div>
-            </div>
-        </dialog>
+    <dialog id="word_modal" class="modal modal-bottom sm:modal-middle">
+        <div class="modal-box">
+            <div id="issue-del-container" class="space-y-6 p-2"></div>
+        </div>
+    </dialog>
     <script src="./js/main.js"></script>
 </body>
 
